@@ -90,7 +90,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-ISC License - See [LICENSE](LICENSE) for details
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
 
 ## Keywords
 
